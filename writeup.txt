@@ -1,0 +1,37 @@
+Even though I have taken help from  LLMs in terms of discussing ideas and coding practices in the following areas :
+1. For extracting the input from the text file 
+2. For generating the output as a text file
+3. For creating a initial multi plan
+4. For herustic search and branch bound search
+,but all my code is written by me.
+
+Name: Sai Charan Seepana
+Roll Number: 125AD0002
+LLM: CHATGPT
+
+Approach
+
+The assignment was implemented using Python 3 and standard libraries.
+
+ 1. Heuristic Search
+A greedy approach is used to select promising trips based on the value gained compared with the trip distance and cost.
+
+2. Branch and Bound
+A depth-first search approach explores possible plans. An upper bound based on the remaining village demand is used to estimate the maximum possible score.
+
+3. Local Search
+The algorithm starts with an initial plan and generates neighbouring plans by making changes to deliveries or helicopter assignments. Valid improvements are accepted.
+
+4. Multi-village Greedy Approach
+The algorithm considers trips that visit one or more villages and selects trips that improve the overall objective.
+
+Comparison
+
+- **Heuristic Search:** Selects promising trips quickly, but may not always find the best solution.
+- **Branch and Bound:** Explores alternative plans but can require significant computation time.
+- **Local Search:** Improves an existing plan through repeated modifications.
+- **Multi-village Greedy:** Allows a helicopter to deliver supplies to multiple villages in one trip.
+
+## Testing
+
+The program was tested using the provided sample inputs. The generated output was checked for the required output structure and assignment constraints.
