@@ -15,7 +15,7 @@ This program solves the helicopter relief-delivery problem using search and opti
 Open a terminal in the assignment folder and run:
 
 ```bash
-python3 assignment.py input.txt output.txt
+python3 assignment.py input1.txt output1.txt
 ```
 
 Arguments:
